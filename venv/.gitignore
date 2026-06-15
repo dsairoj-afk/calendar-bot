@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Build output
+dist/
+build/
+*.spec
+Exe File/
+
+# Chrome profile
+chrome_profile/
+
+# Node
+node_modules/
+
+# Executable output
+*.exe
